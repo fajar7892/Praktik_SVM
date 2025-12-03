@@ -1,1 +1,0 @@
-# Praktik_SVM
